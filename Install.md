@@ -1,0 +1,1 @@
+Clone the git into the plugins directory of wordpress and active the plugin.
