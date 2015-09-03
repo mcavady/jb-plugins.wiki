@@ -1,1 +1,1 @@
-Authors James Mcavady and Bob Toovey
+James Mcavady - https://responsivedeveloper.com/ Bob Toovey - http://buisness-gears.co.uk/
