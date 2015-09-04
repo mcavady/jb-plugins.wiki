@@ -6,4 +6,4 @@
 * Iteration
 * Test
 * Publish free version
-* Work on proversion
+* Work on pro-version
